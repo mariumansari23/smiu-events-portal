@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIU | Student Societies</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <span class="navbar-brand fw-bold">SMIU Events Portal</span>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="societies.html">Societies</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="society-hero text-center text-white py-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Explore Our Societies</h1>
+        <p class="lead">Discover your interests, develop skills and become part of the SMIU community.</p>
+    </div>
+</header>
+
+<!-- Societies Section -->
+<main class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Student Societies</h2>
+        <p class="text-muted">Find your passion and connect with like-minded students.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Society 1 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600" class="card-img-top" alt="Literary Society">
+                <div class="card-body">
+                    <span class="badge bg-primary">Literature</span>
+                    <h5 class="card-title mt-2">Literary Society</h5>
+                    <p class="card-text">Encourages reading, creative writing, poetry and communication skills.</p>
+                    <span class="badge bg-secondary mb-3">120 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Literary Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 2 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" class="card-img-top" alt="Technology Society">
+                <div class="card-body">
+                    <span class="badge bg-success">Technology</span>
+                    <h5 class="card-title mt-2">Technology Society</h5>
+                    <p class="card-text">Explore programming, software development and emerging technologies.</p>
+                    <span class="badge bg-secondary mb-3">150 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Technology Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 3 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600" class="card-img-top" alt="Media Society">
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark">Media</span>
+                    <h5 class="card-title mt-2">Media Society</h5>
+                    <p class="card-text">Develop photography, videography, editing and media production skills.</p>
+                    <span class="badge bg-secondary mb-3">90 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Media Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 4 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600" class="card-img-top" alt="Event Management Society">
+                <div class="card-body">
+                    <span class="badge bg-danger">Management</span>
+                    <h5 class="card-title mt-2">Event Management Society</h5>
+                    <p class="card-text">Learn teamwork, leadership and event planning through activities.</p>
+                    <span class="badge bg-secondary mb-3">100 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Event Management Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 5 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" class="card-img-top" alt="Arts Society">
+                <div class="card-body">
+                    <span class="badge bg-info text-dark">Arts</span>
+                    <h5 class="card-title mt-2">Arts Society</h5>
+                    <p class="card-text">A creative space for painting, drawing, designing and artistic expression.</p>
+                    <span class="badge bg-secondary mb-3">85 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Arts Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 6 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600" class="card-img-top" alt="Sports Society">
+                <div class="card-body">
+                    <span class="badge bg-success">Sports</span>
+                    <h5 class="card-title mt-2">Sports Society</h5>
+                    <p class="card-text">Promotes fitness, sportsmanship and healthy competition.</p>
+                    <span class="badge bg-secondary mb-3">200 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Sports Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 7 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" class="card-img-top" alt="Environmental Society">
+                <div class="card-body">
+                    <span class="badge bg-success">Environment</span>
+                    <h5 class="card-title mt-2">Environmental Society</h5>
+                    <p class="card-text">Creates awareness about sustainability and environmental protection.</p>
+                    <span class="badge bg-secondary mb-3">75 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Environmental Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Society 8 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card society-card h-100">
+                <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600" class="card-img-top" alt="Cultural Society">
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark">Culture</span>
+                    <h5 class="card-title mt-2">Cultural Society</h5>
+                    <p class="card-text">Celebrates cultural diversity, traditions and student creativity.</p>
+                    <span class="badge bg-secondary mb-3">110 Members</span>
+                    <button class="btn btn-primary w-100 join-btn" data-society="Cultural Society" data-bs-toggle="modal" data-bs-target="#joinModal">Join Society</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- Join Society Modal -->
+<div class="modal fade" id="joinModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Join a Society</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <div id="societySuccess" class="alert alert-success d-none">
+                    Your membership request has been submitted successfully!
+                </div>
+
+                <form id="societyForm" novalidate>
+
+                    <div class="mb-3">
+                        <label for="studentName" class="form-label">Student Name</label>
+                        <input type="text" class="form-control" id="studentName" required>
+                        <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="studentEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="studentEmail" required>
+                        <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="rollNumber" class="form-label">University Roll Number</label>
+                        <input type="text" class="form-control" id="rollNumber" placeholder="BSE-24S-000" required>
+                        <div class="invalid-feedback">Please enter your roll number.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="selectedSociety" class="form-label">Select Society</label>
+                        <select class="form-select" id="selectedSociety" required>
+                            <option value="">Choose Society</option>
+                            <option>Literary Society</option>
+                            <option>Technology Society</option>
+                            <option>Media Society</option>
+                            <option>Event Management Society</option>
+                            <option>Arts Society</option>
+                            <option>Sports Society</option>
+                            <option>Environmental Society</option>
+                            <option>Cultural Society</option>
+                        </select>
+                        <div class="invalid-feedback">Please select a society.</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Submit Request</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+        <h5>SMIU Events Portal</h5>
+        <p class="mb-1">Discover. Participate. Connect.</p>
+        <p class="mb-0">&copy; 2026 SMIU Events Portal. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/forms.js"></script>
+
+</body>
+</html>
