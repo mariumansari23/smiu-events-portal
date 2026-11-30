@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover campus events, student societies, workshops, competitions and activities at Sindh Madressatul Islam University.">
+    <title>SMIU Events Portal | Discover Campus Life</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg site-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>
+                <span class="brand-name d-block">SMIU Events</span>
+                <span class="brand-subtitle d-block">CAMPUS LIFE & COMMUNITY</span>
+            </span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="events.html">Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="event-details.html">Event Details</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="societies.html">Societies</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="register.html">Register</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                    <a href="events.html" class="btn btn-brand btn-sm px-3">
+                        Explore Events <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+
+<header class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="bi bi-stars me-2"></i>
+                Your Campus. Your Community. Your Experience.
+            </span>
+
+            <h1>
+                Make Your Campus Life
+                <span>Unforgettable.</span>
+            </h1>
+
+            <p>
+                Discover exciting events, connect with student societies,
+                explore new opportunities and make every university moment count
+                at Sindh Madressatul Islam University.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2">
+                <a href="events.html" class="btn btn-gold">
+                    Explore Events <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+                <a href="societies.html" class="btn btn-outline-light rounded-3 px-4 py-3 fw-bold">
+                    Discover Societies
+                </a>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- ================= FEATURED EVENTS ================= -->
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">FEATURED EXPERIENCES</span>
+            <h2>Events Worth Showing Up For.</h2>
+            <p>
+                From innovation and creativity to culture and celebration,
+                explore the experiences shaping our campus community.
+            </p>
+        </div>
+
+        <div id="featuredEventsCarousel"
+             class="carousel slide featured-carousel"
+             data-bs-ride="carousel"
+             data-bs-interval="5000">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#featuredEventsCarousel"
+                        data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+
+                <button type="button" data-bs-target="#featuredEventsCarousel"
+                        data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                <button type="button" data-bs-target="#featuredEventsCarousel"
+                        data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400&q=85"
+                         alt="Students attending a university conference">
+
+                    <div class="carousel-caption">
+                        <span class="category-badge mb-3">Innovation</span>
+                        <h3>Innovation & Technology Summit</h3>
+                        <p>
+                            Explore emerging technologies, innovative ideas
+                            and the future of digital transformation.
+                        </p>
+                        <a href="event-details.html" class="btn btn-gold">
+                            Explore Event
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=85"
+                         alt="Music and cultural celebration">
+
+                    <div class="carousel-caption">
+                        <span class="category-badge mb-3">Culture</span>
+                        <h3>Campus Cultural Festival</h3>
+                        <p>
+                            Celebrate creativity, traditions, music and
+                            the diversity of our university community.
+                        </p>
+                        <a href="events.html" class="btn btn-gold">
+                            Explore Events
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1400&q=85"
+                         alt="Students collaborating in a university activity">
+
+                    <div class="carousel-caption">
+                        <span class="category-badge mb-3">Education</span>
+                        <h3>Student Leadership Conference</h3>
+                        <p>
+                            Build leadership skills, exchange ideas and
+                            connect with inspiring student leaders.
+                        </p>
+                        <a href="events.html" class="btn btn-gold">
+                            Discover More
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#featuredEventsCarousel"
+                    data-bs-slide="prev"
+                    aria-label="Previous featured event">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#featuredEventsCarousel"
+                    data-bs-slide="next"
+                    aria-label="Next featured event">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= UPCOMING EVENTS ================= -->
+
+<section class="section-padding bg-white">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">UPCOMING EVENTS</span>
+            <h2>What's Happening on Campus?</h2>
+            <p>
+                Find your next opportunity to learn, compete, connect
+                and experience university life.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Event 1 -->
+            <div class="col-sm-6 col-lg-3">
+                <article class="event-card">
+
+                    <div class="event-card-image">
+                        <span class="event-date-badge">15 DEC</span>
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                             alt="Technology conference">
+                    </div>
+
+                    <div class="event-card-body">
+                        <span class="category-badge">Technology</span>
+                        <h3>Tech Innovation Summit</h3>
+
+                        <p>
+                            Discover emerging technologies, innovation
+                            and opportunities in the digital world.
+                        </p>
+
+                        <div class="event-meta mb-3">
+                            <div class="mb-2">
+                                <i class="bi bi-calendar3 me-2"></i>
+                                15 December 2026
+                            </div>
+
+                            <div>
+                                <i class="bi bi-geo-alt me-2"></i>
+                                SMIU Campus
+                            </div>
+                        </div>
+
+                        <a href="event-details.html"
+                           class="btn btn-outline-brand w-100">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="col-sm-6 col-lg-3">
+                <article class="event-card">
+
+                    <div class="event-card-image">
+                        <span class="event-date-badge">18 DEC</span>
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80"
+                             alt="Student cultural event">
+                    </div>
+
+                    <div class="event-card-body">
+                        <span class="category-badge">Culture</span>
+                        <h3>Cultural Fest 2026</h3>
+
+                        <p>
+                            Experience vibrant cultural performances,
+                            creativity and campus celebrations.
+                        </p>
+
+                        <div class="event-meta mb-3">
+                            <div class="mb-2">
+                                <i class="bi bi-calendar3 me-2"></i>
+                                18 December 2026
+                            </div>
+
+                            <div>
+                                <i class="bi bi-geo-alt me-2"></i>
+                                SMIU Campus
+                            </div>
+                        </div>
+
+                        <a href="event-details.html"
+                           class="btn btn-outline-brand w-100">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="col-sm-6 col-lg-3">
+                <article class="event-card">
+
+                    <div class="event-card-image">
+                        <span class="event-date-badge">20 DEC</span>
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80"
+                             alt="Students at an academic conference">
+                    </div>
+
+                    <div class="event-card-body">
+                        <span class="category-badge">Academic</span>
+                        <h3>Leadership Conference</h3>
+
+                        <p>
+                            Develop leadership, teamwork and communication
+                            through interactive sessions.
+                        </p>
+
+                        <div class="event-meta mb-3">
+                            <div class="mb-2">
+                                <i class="bi bi-calendar3 me-2"></i>
+                                20 December 2026
+                            </div>
+
+                            <div>
+                                <i class="bi bi-geo-alt me-2"></i>
+                                SMIU Campus
+                            </div>
+                        </div>
+
+                        <a href="event-details.html"
+                           class="btn btn-outline-brand w-100">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="col-sm-6 col-lg-3">
+                <article class="event-card">
+
+                    <div class="event-card-image">
+                        <span class="event-date-badge">22 DEC</span>
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                             alt="Students participating in a workshop">
+                    </div>
+
+                    <div class="event-card-body">
+                        <span class="category-badge">Workshop</span>
+                        <h3>Creative Skills Workshop</h3>
+
+                        <p>
+                            Learn practical skills, explore creativity
+                            and collaborate with fellow students.
+                        </p>
+
+                        <div class="event-meta mb-3">
+                            <div class="mb-2">
+                                <i class="bi bi-calendar3 me-2"></i>
+                                22 December 2026
+                            </div>
+
+                            <div>
+                                <i class="bi bi-geo-alt me-2"></i>
+                                SMIU Campus
+                            </div>
+                        </div>
+
+                        <a href="event-details.html"
+                           class="btn btn-outline-brand w-100">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="events.html" class="btn btn-brand">
+                View All Events <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= WHY JOIN ================= -->
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="section-heading text-center mx-auto">
+            <span class="section-label">THE CAMPUS EXPERIENCE</span>
+            <h2>More Than Just a University.</h2>
+            <p>
+                Make connections, discover your potential and create
+                experiences that go beyond the classroom.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-lightbulb"></i>
+                    </div>
+
+                    <h3>Learn & Grow</h3>
+
+                    <p>
+                        Participate in workshops, seminars and competitions
+                        that help develop academic and professional skills.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h3>Connect & Collaborate</h3>
+
+                    <p>
+                        Meet students from different departments,
+                        build friendships and work together on new ideas.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-trophy"></i>
+                    </div>
+
+                    <h3>Explore Your Passion</h3>
+
+                    <p>
+                        Join societies, participate in activities
+                        and discover new interests outside the classroom.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="stats-section section-padding">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-6 col-lg-3">
+                <div class="stat-item">
+                    <h3>10+</h3>
+                    <p>Events to Explore</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stat-item">
+                    <h3>8+</h3>
+                    <p>Student Societies</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stat-item">
+                    <h3>3</h3>
+                    <p>Team Members</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stat-item">
+                    <h3>6</h3>
+                    <p>Portal Pages</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= CALL TO ACTION ================= -->
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="cta-section text-center">
+
+            <span class="section-label">YOUR NEXT EXPERIENCE</span>
+
+            <h2 class="mb-3">Ready to Be Part of Campus Life?</h2>
+
+            <p class="text-secondary mx-auto mb-4" style="max-width:650px;">
+                Explore upcoming events, meet like-minded students
+                and make the most of your university journey.
+            </p>
+
+            <a href="events.html" class="btn btn-brand">
+                Find Your Next Event
+                <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <a class="d-flex align-items-center gap-3 mb-3" href="index.html">
+                    <span class="brand-mark">S</span>
+                    <span>
+                        <span class="brand-name d-block text-white">SMIU Events</span>
+                        <span class="brand-subtitle d-block">CAMPUS LIFE & COMMUNITY</span>
+                    </span>
+                </a>
+
+                <p>
+                    Your digital gateway to campus events, student societies,
+                    activities and opportunities at SMIU.
+                </p>
+
+            </div>
+
+            <div class="col-6 col-lg-2">
+
+                <h5 class="footer-heading">Quick Links</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html">Home</a></li>
+                    <li class="mb-2"><a href="events.html">Events</a></li>
+                    <li class="mb-2"><a href="societies.html">Societies</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-6 col-lg-3">
+
+                <h5 class="footer-heading">Explore</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="register.html">Registration</a></li>
+                    <li class="mb-2"><a href="event-details.html">Event Details</a></li>
+                    <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h5 class="footer-heading">University</h5>
+
+                <p>
+                    <i class="bi bi-geo-alt me-2"></i>
+                    Sindh Madressatul Islam University, Karachi
+                </p>
+
+                <p>
+                    <i class="bi bi-mortarboard me-2"></i>
+                    Student Campus Community
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr class="footer-divider my-4">
+
+        <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
+            <p class="mb-0">
+                &copy; 2026 SMIU Events Portal. All rights reserved.
+            </p>
+
+            <p class="mb-0">
+                Designed for campus community engagement.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Shared JavaScript -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
